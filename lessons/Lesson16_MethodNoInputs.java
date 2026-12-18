@@ -1,4 +1,7 @@
 // HAWKBOTS JAVA | LESSON 16: A Method With No Inputs
+//   A method is a named group of instructions. You write the steps once, then
+//   "call" the method by name whenever you want those steps to run.
+//   main is a method too. It's the one Java runs first.
 //
 //       static void printSeparator() { ... }
 //              ^^^^ ^^^^^^^^^^^^^^ ^^
@@ -6,6 +9,13 @@
 //              "void" = gives nothing back
 //
 //   Calling it:  printSeparator();
+//
+//   - When Java reaches a call, it jumps into the method, runs every line in
+//     it, then comes back and continues with the line after the call.
+//   - Write the method inside the class's braces, but OUTSIDE main's braces.
+//   - For now, start every method with "static". You'll learn why later.
+//   - Method names use camelCase, like variables. Most start with a verb,
+//     because a method does something.
 //
 
 public class Lesson16_MethodNoInputs {
@@ -15,6 +25,7 @@ public class Lesson16_MethodNoInputs {
         printSeparator();   // same code, reused - no copy/paste needed
     }
 
+    // This method sits outside main, but main can still call it.
     static void printSeparator() {
         System.out.println("------------------------------------------");
     }

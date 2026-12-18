@@ -6,8 +6,15 @@
 //       for (String target : targets) { ... }
 //       read as: "for each String target IN targets"
 //
+//   - In Way 1, notice  i < targets.size()  uses <, not <=. The last index is
+//     always one less than the size, so <= would ask for an index that
+//     doesn't exist and crash.
+//   - In Way 2, "target" is a new variable. Each pass, it holds the next item
+//     in the list. You can pick any name for it.
+//
 //   GOTCHA: lists of numbers use Integer / Double (capital letter), not int / double.
 //           ArrayList<Integer> works.  ArrayList<int> does not.
+//           You can still add plain numbers to the list, like scores.add(10).
 //
 
 import java.util.ArrayList;
@@ -32,7 +39,7 @@ public class Lesson21_ArrayListLoops {
         // Filling a list with a loop
         ArrayList<Integer> scores = new ArrayList<>();
         for (int i = 1; i <= 5; i++) {
-            scores.add(i * 10);
+            scores.add(i * 10);    // adds 10, then 20, then 30...
         }
         System.out.println("Scores: " + scores);   // [10, 20, 30, 40, 50]
     }

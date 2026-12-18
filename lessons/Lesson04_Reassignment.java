@@ -1,6 +1,12 @@
 // HAWKBOTS JAVA | LESSON 04: Changing a Variable (Re-assignment)
 //   You can put a new value in an existing box. The old value is gone.
-//   Only write the type the FIRST time (when you create the variable).
+//
+//   - Only write the type the FIRST time (when you create the variable).
+//     If you write the type again, Java thinks you're making a second box
+//     with the same name, and shows an error.
+//   - The new value must be the same type: ballsLoaded can't become "three".
+//   - A println shows what's in the box AT THAT MOMENT. Changing the box
+//     later doesn't change lines that were already printed.
 //
 
 public class Lesson04_Reassignment {

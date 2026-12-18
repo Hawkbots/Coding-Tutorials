@@ -1,7 +1,17 @@
 // HAWKBOTS JAVA | LESSON 07: Joining Text Together (Concatenation)
 //   When + has a String on either side, it GLUES text together instead of adding.
 //   Numbers and booleans get turned into text automatically.
-//   Remember to include spaces inside the quotes!
+//
+//   Java does NOT add spaces for you. Put them inside the quotes yourself:
+//       "Balls: " + 3   gives  Balls: 3
+//       "Balls:" + 3    gives  Balls:3
+//
+//   Java works through the + signs from left to right. Once it has made
+//   some text, every + after that glues instead of adding:
+//       "Sum: " + 2 + 3
+//       "Sum: 2" + 3       (text + number = text)
+//       "Sum: 23"
+//   Parentheses fix this, because Java does what's inside them first.
 //
 
 public class Lesson07_Concatenation {

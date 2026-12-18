@@ -1,5 +1,6 @@
 // HAWKBOTS JAVA | LESSON 02: Your First Variable
-//   A variable is a named box that holds a value.
+//   A variable is a named box that holds a value. Once a value is in the box,
+//   you can use the name anywhere you need that value.
 //
 //       int  teamNumber  =  5000;
 //       ^^^  ^^^^^^^^^^  ^  ^^^^
@@ -7,7 +8,18 @@
 //                        "put this value into the box"
 //
 //   - "int" means the box holds a whole number (an integer).
+//   - The = sign does NOT mean "equals" like in math class. It means
+//     "store the value on the right in the box on the left."
 //   - To print a variable, use its name WITHOUT quotes.
+//     With quotes, Java sees plain text and prints the letters themselves.
+//
+//   NAMING RULES: no spaces, and a name can't start with a number.
+//   Java programmers start names lowercase and capitalize each new word,
+//   like teamNumber. This style is called "camelCase."
+//   Capital letters matter: teamNumber and TeamNumber are two different names.
+//
+//   TIP: A comment at the end of a line, like  // 5000, tells you what that
+//   line should print. Run the program and compare.
 //
 
 public class Lesson02_FirstVariable {

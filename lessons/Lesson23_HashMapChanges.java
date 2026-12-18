@@ -4,6 +4,11 @@
 //   - .containsKey(key)  true if that key is in the map
 //   - .remove(key)       deletes the key and its value
 //
+//   - There's no separate "update" command. Using .put again IS the update.
+//   - Use .containsKey before .get when a key might be missing. That avoids
+//     the null crash from Lesson 22.
+//   - Removing a key that isn't in the map does nothing. It doesn't crash.
+//
 
 import java.util.HashMap;
 
@@ -20,7 +25,7 @@ public class Lesson23_HashMapChanges {
         points.remove("Trap");
         System.out.println("After remove: " + points);
 
-        if (points.containsKey("Trap")) {
+        if (points.containsKey("Trap")) {      // check first, so .get is safe
             System.out.println("Trap is worth " + points.get("Trap"));
         } else {
             System.out.println("No Trap entry.");
