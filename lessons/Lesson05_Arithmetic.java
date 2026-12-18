@@ -1,7 +1,13 @@
 // HAWKBOTS JAVA | LESSON 05: Arithmetic
 //   +  add      -  subtract      *  multiply      /  divide
-//   Java follows normal math order: * and / happen before + and -.
-//   Use parentheses ( ) to control the order, just like in math class.
+//
+//   - Multiply is * (Shift+8), not x.
+//   - You can do math with variables, not just with plain numbers.
+//     Java looks up the value in each box, then does the math.
+//   - Java follows normal math order: * and / happen before + and -.
+//     Use parentheses ( ) to control the order, just like in math class.
+//
+//   Dividing two whole numbers has a surprise. You'll see it in the next lesson.
 //
 
 public class Lesson05_Arithmetic {
@@ -9,7 +15,7 @@ public class Lesson05_Arithmetic {
         int scored = 10;
         int penalties = 2;
 
-        int finalScore = scored - penalties;
+        int finalScore = scored - penalties;   // Java uses 10 - 2
         System.out.println(finalScore);   // 8
 
         int doubled = scored * 2;

@@ -4,7 +4,13 @@
 //     x -= 5;   is the same as   x = x - 5;
 //     x++;      is the same as   x = x + 1;
 //     x--;      is the same as   x = x - 1;
-//   You'll see these constantly in loops (Part D).
+//
+//   How to read  x = x + 5:  "take what's in x, add 5, and put the answer
+//   back in x." Java does the right side first, then stores it on the left.
+//   That's why it isn't nonsense, even though it looks wrong in math class.
+//
+//   x++ is said "x plus plus". It's used for counting up by one.
+//   You'll see these shortcuts all the time in loops (Lessons 14 and 15).
 //
 
 public class Lesson08_Shortcuts {

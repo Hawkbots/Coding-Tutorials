@@ -3,6 +3,20 @@
 //   ||  OR  - true if AT LEAST ONE side is true
 //   !   NOT - flips true to false, and false to true
 //
+//   Typing them: & is Shift+7. | is Shift+\ (the key above Enter).
+//   AND and OR always use TWO symbols: && and ||.
+//
+//   Every possible answer:
+//       a       b       a && b    a || b
+//       true    true    true      true
+//       true    false   false     true
+//       false   true    false     true
+//       false   false   false     false
+//
+//   You can combine comparisons too:   ballsLoaded > 0 && ballsLoaded < 5
+//   But each side must be a full comparison. Writing  ballsLoaded > 0 && < 5
+//   is an error.
+//
 
 public class Lesson10_CombiningBooleans {
     public static void main(String[] args) {

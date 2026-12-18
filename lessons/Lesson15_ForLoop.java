@@ -8,6 +8,13 @@
 //            (runs once)  going if   pass, do this
 //                         true
 //
+//   The order is: 1, then check 2, run the block, do 3, check 2, run the block,
+//   do 3, ... until 2 is false. The three parts are split by semicolons.
+//
+//   - "i" is just a variable name. Programmers use i for counters out of habit.
+//   - A variable made in the for line only exists inside that loop. That's why
+//     the countdown below can make its own new "int i".
+//
 
 public class Lesson15_ForLoop {
     public static void main(String[] args) {
@@ -17,10 +24,10 @@ public class Lesson15_ForLoop {
         }
 
         // The same thing written as a while loop, for comparison:
-        int j = 1;
-        while (j <= 5) {
+        int j = 1;              // 1. start
+        while (j <= 5) {        // 2. keep going if true
             System.out.println("  Pass number " + j);
-            j++;
+            j++;                // 3. after each pass
         }
 
         // Counting down

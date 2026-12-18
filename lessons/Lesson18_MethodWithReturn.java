@@ -1,4 +1,7 @@
 // HAWKBOTS JAVA | LESSON 18: A Method That Gives Back an Answer (return)
+//   A void method DOES something (like printing). A method with a return type
+//   ANSWERS something, and hands the answer back to you.
+//
 //   Replace "void" with a type to say what kind of answer comes back.
 //   "return" sends that answer back to the line that called the method,
 //   and the method stops right there.
@@ -8,6 +11,11 @@
 //              gives back an int
 //
 //       int total = add(10, 2);   // total = 12
+//
+//   - Think of the call add(10, 2) as being replaced by its answer, 12.
+//   - The answer must match the type: a method marked int must return an int.
+//   - Every possible path through the method must reach a return. In clamp()
+//     below, each of the three branches has its own return.
 //
 
 public class Lesson18_MethodWithReturn {
@@ -31,11 +39,11 @@ public class Lesson18_MethodWithReturn {
     // so this kind of method is common in robot code.
     static double clamp(double value, double min, double max) {
         if (value < min) {
-            return min;
+            return min;        // too low: give back the lowest allowed value
         } else if (value > max) {
-            return max;
+            return max;        // too high: give back the highest allowed value
         } else {
-            return value;
+            return value;      // already in range: give it back unchanged
         }
     }
 }

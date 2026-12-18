@@ -1,7 +1,14 @@
 // HAWKBOTS JAVA | LESSON 13: if / else if / else
-//   Checks conditions in order, top to bottom.
+//   Use this when there are more than two possible paths.
+//   Java checks the conditions in order, top to bottom.
 //   The FIRST one that is true wins; the rest are skipped.
 //   The final else catches everything that didn't match.
+//
+//   - You can have as many "else if" parts as you need.
+//   - The final else is optional. Without it, it's possible that no block runs.
+//   - ORDER MATTERS: put the most specific check first. Below, if the
+//     "ballsLoaded > 0" check came first, it would win every time balls were
+//     loaded, and "Firing!" could never print.
 //
 
 public class Lesson13_ElseIf {
@@ -15,6 +22,7 @@ public class Lesson13_ElseIf {
             // only reached when the first condition was false
             System.out.println("Balls loaded but RPM too low, spinning up...");
         } else {
+            // only reached when BOTH conditions above were false
             System.out.println("No balls loaded.");
         }
     }
