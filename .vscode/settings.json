@@ -1,0 +1,10 @@
+{
+  "java.project.sourcePaths": ["lessons"],
+  "java.debug.settings.onBuildFailureProceed": true,
+  "files.exclude": {
+    "**/*.class": true,
+    "bin": true,
+    ".devcontainer": true,
+    ".vscode": true
+  }
+}

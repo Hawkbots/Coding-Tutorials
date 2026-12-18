@@ -1,0 +1,49 @@
+#!/usr/bin/env bash
+# HawkBots lesson helper.
+#   lesson            list all lessons
+#   lesson 5          open lesson 5 in the editor
+#   lesson run 5      run lesson 5 in the terminal
+#   lesson reset 5    undo your changes to lesson 5 (back to the original)
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+LESSONS="$ROOT/lessons"
+
+find_lesson() {
+  local n
+  n=$(printf "%02d" "$((10#$1))" 2>/dev/null) || { echo "Not a lesson number: $1" >&2; exit 1; }
+  local f
+  f=$(ls "$LESSONS"/Lesson"${n}"_*.java 2>/dev/null | head -n 1 || true)
+  [[ -n "$f" ]] || { echo "No lesson $1. Type 'lesson' to see the list." >&2; exit 1; }
+  echo "$f"
+}
+
+list() {
+  echo "HawkBots Java lessons:"
+  for f in "$LESSONS"/Lesson*.java; do
+    title=$(head -n 1 "$f" | sed 's#^// HAWKBOTS JAVA | ##')
+    echo "  $title"
+  done
+  echo
+  echo "Open one:  lesson 1      Run it:  lesson run 1      Start over:  lesson reset 1"
+}
+
+case "${1:-}" in
+  "" | -h | --help | list)
+    list ;;
+  run)
+    f=$(find_lesson "${2:?Usage: lesson run <number>}")
+    echo "Running $(basename "$f")..."
+    echo "----------------------------------------"
+    java "$f" ;;
+  reset)
+    f=$(find_lesson "${2:?Usage: lesson reset <number>}")
+    git -C "$ROOT" checkout -- "$f"
+    echo "Restored $(basename "$f") to the original." ;;
+  *)
+    f=$(find_lesson "$1")
+    if command -v code >/dev/null 2>&1; then
+      code -r "$f"
+    fi
+    echo "Opened $(basename "$f"). Click 'Run' above main(), or type: lesson run $1" ;;
+esac
