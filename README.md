@@ -8,6 +8,8 @@ No installs needed: everything runs in your browser with **GitHub Codespaces**.
 
 ## Getting started
 
+**New here? Watch the walk-through video first:** [Setting up and getting started in Codespaces](https://youtu.be/ut9P-Ckt_AU)
+
 Click this button to launch your own codespace (you need to be signed in to GitHub):
 
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/Hawkbots/Coding-Tutorials?quickstart=1)
